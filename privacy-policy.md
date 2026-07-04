@@ -69,4 +69,19 @@ If you have any questions about this Privacy Policy, please contact us at:
 
 ---
 
+## 8. How to Delete Your Data
+
+All your data is stored only on your device. To delete it:
+
+**Option 1 — In-app reset:**
+Open the app → Settings → Reset All Data → Confirm.
+This permanently deletes all transactions, bills, lend records, events, and settings.
+
+**Option 2 — Uninstall the app:**
+Uninstalling the app removes all data from your device.
+
+For any data deletion requests, contact: sansakh2000@gmail.com
+
+---
+
 *Sripada Expense Buddy is developed independently. All financial data remains private and on your device.*
